@@ -1,10 +1,10 @@
 {
-    "last_updated": "2026-11-15T04:34:33.406093",
+    "last_updated": "2026-12-01T13:59:26.351666",
     "signals": {
         "logistics_momentum": {
             "metric": "FASTag Logistics",
             "status": "Failed",
-            "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"table\") to be visible\n"
+            "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.npci.org.in/what-we-do/netc-fastag/product-statistics\", waiting until \"networkidle\"\n"
         },
         "commodity_freight": {
             "metric": "Port Cargo Traffic",
